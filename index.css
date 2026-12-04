@@ -1,0 +1,1386 @@
+
+/* FINBRIDGE COLOUR PALETTE */
+
+:root {
+    --cream: #F8F3EC;
+    --plum: #25152F;
+    --gold: #C9A66B;
+    --lavender: #E9E0F0;
+    --text: #514B54;
+}
+
+
+/* GENERAL STYLING */
+
+body {
+    background-color: var(--cream);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+
+/* HEADINGS */
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: var(--plum);
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background-color: var(--cream);
+    border-bottom: 1px solid #e7ded4;
+}
+
+.brand-name {
+    color: var(--plum);
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--text);
+}
+
+.nav-link:hover {
+    color: var(--gold);
+}
+
+
+/* HERO SECTION */
+
+.hero-section {
+    padding: 100px 0;
+}
+
+.eyebrow {
+    color: #987746;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-title {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero-copy {
+    font-size: 17px;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+
+/* BUTTONS */
+
+.btn-plum {
+    background-color: var(--plum);
+    color: white;
+    border-radius: 30px;
+    padding: 12px 25px;
+}
+
+.btn-plum:hover {
+    background-color: #43264f;
+    color: white;
+}
+
+.btn-outline-plum {
+    border: 1px solid var(--plum);
+    color: var(--plum);
+    border-radius: 30px;
+    padding: 12px 25px;
+}
+
+.btn-outline-plum:hover {
+    background-color: var(--plum);
+    color: white;
+}
+
+
+/* HERO VISUAL CARD */
+
+.hero-art {
+    background-color: var(--lavender);
+    min-height: 330px;
+    border-radius: 48% 48% 18px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+}
+
+.hero-note {
+    background-color: white;
+    padding: 30px;
+    border-radius: 18px;
+    max-width: 300px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        padding: 55px 0;
+    }
+
+    .hero-title {
+        font-size: 43px;
+    }
+
+    .hero-art {
+        margin-top: 30px;
+    }
+
+}
+
+
+/* FINANCE MADE SIMPLE */
+
+.finance-section {
+    background-color: #F8F3EC;
+    padding: 80px 0;
+}
+
+.section-label {
+    color: #C9A66B;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    color: #25152F;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #514B54;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.finance-card {
+    background-color: #FFFFFF;
+    padding: 30px 24px;
+    border-radius: 14px;
+    height: 100%;
+    border: 1px solid #E9E0F0;
+    transition: 0.2s ease;
+}
+
+.finance-card:hover {
+    border-color: #C9A66B;
+}
+
+.card-icon {
+    color: #C9A66B;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.finance-card h4 {
+    color: #25152F;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.finance-card p {
+    color: #514B54;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 95px;
+}
+
+.finance-card a {
+    color: #25152F;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.finance-card a:hover {
+    color: #B28B4E;
+}
+
+
+/* MONEY IN REAL LIFE */
+
+.real-life-section {
+    background-color: #E9E0F0;
+    padding: 85px 0;
+}
+
+.real-life-heading {
+    max-width: 650px;
+}
+
+.real-life-heading h2 {
+    color: #25152F;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.real-life-heading .section-description {
+    margin: 0;
+}
+
+.life-card {
+    background-color: #F8F3EC;
+    padding: 35px 28px;
+    border-radius: 14px;
+    height: 100%;
+    min-height: 290px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.life-card-highlight {
+    background-color: #25152F;
+    color: #F8F3EC;
+}
+
+.life-number {
+    color: #C9A66B;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 35px;
+}
+
+.life-card h3 {
+    font-size: 23px;
+    margin-bottom: 14px;
+    color: #25152F;
+}
+
+.life-card-highlight h3 {
+    color: #F8F3EC;
+}
+
+.life-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #514B54;
+}
+
+.life-card-highlight p {
+    color: #E9E0F0;
+}
+
+.life-card a {
+    margin-top: auto;
+    padding-top: 18px;
+    color: #25152F;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.life-card-highlight a {
+    color: #C9A66B;
+}
+
+.life-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* SECTION 4: MONEY PERSONALITY */
+
+.personality-section {
+    background-color: #F8F3EC;
+    padding: 90px 0;
+}
+
+.personality-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.personality-text {
+    max-width: 480px;
+}
+
+.personality-text h2 {
+    color: #25152F;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.personality-text p {
+    color: #514B54;
+    line-height: 1.8;
+}
+
+.personality-button {
+    display: inline-block;
+    background-color: #25152F;
+    color: #F8F3EC;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.personality-button:hover {
+    background-color: #493653;
+    color: #FFFFFF;
+}
+
+.personality-visual {
+    background-color: #E9D7D2;
+    width: 45%;
+    min-height: 320px;
+    border-radius: 180px 180px 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+}
+
+.personality-note {
+    background-color: #FFFFFF;
+    padding: 35px;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 330px;
+}
+
+.personality-note span {
+    color: #B28B4E;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.personality-note h3 {
+    color: #25152F;
+    font-size: 25px;
+    margin-top: 22px;
+}
+
+.personality-note p {
+    color: #514B54;
+    font-size: 14px;
+}
+
+.personality-symbol {
+    color: #C9A66B;
+    font-size: 35px;
+    text-align: right;
+    margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+    .personality-content {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .personality-text h2 {
+        font-size: 34px;
+    }
+
+    .personality-visual {
+        width: 100%;
+    }
+}
+
+
+/* SECTION 5: SCAMSHIELD */
+
+.scamshield-section {
+    background-color: #25152F;
+    padding: 90px 0;
+}
+
+.scamshield-heading {
+    max-width: 650px;
+    margin-bottom: 50px;
+}
+
+.scam-label {
+    color: #C9A66B;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.scamshield-heading h2 {
+    color: #F8F3EC;
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.scamshield-heading > p:last-child {
+    color: #D9CEDD;
+    line-height: 1.8;
+}
+
+.scam-card {
+    background-color: #38283F;
+    border: 1px solid #594761;
+    border-radius: 14px;
+    padding: 30px;
+    height: 100%;
+    min-height: 255px;
+}
+
+.scam-number {
+    color: #C9A66B;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.scam-card h3 {
+    color: #F8F3EC;
+    font-size: 21px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.scam-card p {
+    color: #D9CEDD;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.scamshield-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-top: 45px;
+    padding-top: 25px;
+    border-top: 1px solid #594761;
+}
+
+.scamshield-bottom p {
+    color: #F8F3EC;
+    margin: 0;
+}
+
+.scamshield-bottom a {
+    color: #C9A66B;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.scamshield-bottom a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .scamshield-heading h2 {
+        font-size: 34px;
+    }
+
+    .scamshield-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
+/* SCAMSHIELD DEDICATED PAGE */
+
+.scam-page-hero {
+    background-color: #25152F;
+    padding: 90px 0;
+}
+
+.scam-page-hero h1 {
+    color: #F8F3EC;
+    font-size: 48px;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.scam-page-hero > .container > p:last-child {
+    color: #E9E0F0;
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+.navbar-brand {
+    color: #25152F;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.back-home {
+    color: #25152F;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.scam-page-content {
+    background-color: #F8F3EC;
+    padding: 75px 0;
+}
+
+.scam-page-content h2 {
+    color: #25152F;
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.scam-detail-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E0F0;
+    border-radius: 14px;
+    padding: 30px;
+    height: 100%;
+}
+
+.scam-detail-card span {
+    color: #C9A66B;
+    font-weight: 700;
+}
+
+.scam-detail-card h3 {
+    color: #25152F;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.scam-detail-card p {
+    color: #514B54;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.scam-safety-note {
+    background-color: #E9E0F0;
+    padding: 35px;
+    border-radius: 14px;
+    margin-top: 45px;
+}
+
+.scam-safety-note h3 {
+    color: #25152F;
+}
+
+.scam-safety-note p {
+    color: #514B54;
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+.scam-page-footer {
+    background-color: #25152F;
+    padding: 25px 0;
+}
+
+.scam-page-footer p {
+    color: #F8F3EC;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .scam-page-hero h1 {
+        font-size: 36px;
+    }
+}
+
+
+/* SECTION 6: STUDENT CORNER */
+
+.student-section {
+    background-color: #F8F3EC;
+    padding: 90px 0;
+}
+
+.student-heading {
+    max-width: 650px;
+    margin-bottom: 50px;
+}
+
+.student-heading h2 {
+    color: #25152F;
+    font-size: 40px;
+    margin-bottom: 18px;
+}
+
+.student-heading > p:last-child {
+    color: #514B54;
+    line-height: 1.8;
+}
+
+.student-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E0F0;
+    border-radius: 14px;
+    padding: 30px;
+    min-height: 310px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.student-card-middle {
+    background-color: #E9D7D2;
+    border-color: #E9D7D2;
+}
+
+.student-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #B28B4E;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.student-icon {
+    font-size: 25px;
+}
+
+.student-card h3 {
+    color: #25152F;
+    font-size: 24px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.student-card p {
+    color: #514B54;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.student-card a {
+    color: #25152F;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.student-card a:hover {
+    color: #B28B4E;
+    text-decoration: underline;
+}
+
+.student-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid #E9E0F0;
+    margin-top: 45px;
+    padding-top: 25px;
+}
+
+.student-bottom p {
+    color: #514B54;
+    margin: 0;
+}
+
+.student-bottom a {
+    color: #25152F;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.student-bottom a:hover {
+    color: #B28B4E;
+}
+
+@media (max-width: 768px) {
+    .student-heading h2 {
+        font-size: 33px;
+    }
+
+    .student-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* STUDENT CORNER PAGE */
+
+.student-page-hero {
+    background-color: #25152F;
+    padding: 90px 0;
+}
+
+.student-page-hero h1 {
+    color: #F8F3EC;
+    font-size: 48px;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.student-page-hero > .container > p:last-child {
+    color: #E9E0F0;
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+.student-page-content {
+    background-color: #F8F3EC;
+    padding: 75px 0;
+}
+
+.student-page-content h2 {
+    color: #25152F;
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.student-detail-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E0F0;
+    border-radius: 14px;
+    padding: 30px;
+    height: 100%;
+    min-height: 260px;
+}
+
+.student-detail-card span {
+    color: #B28B4E;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.student-detail-card h3 {
+    color: #25152F;
+    font-size: 22px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.student-detail-card p {
+    color: #514B54;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .student-page-hero h1 {
+        font-size: 36px;
+    }
+}
+
+/* SECTION 7: FINBRIDGE FOOTER */
+
+.main-footer {
+    background-color: #25152F;
+    padding: 70px 0 25px;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 55px;
+}
+
+.footer-brand h2 {
+    color: #F8F3EC;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: #D9CEDD;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 300px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.footer-links h4 {
+    color: #C9A66B;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #E9E0F0;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #C9A66B;
+}
+
+.footer-bottom {
+    border-top: 1px solid #594761;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: #BDB0C2;
+    font-size: 12px;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .footer-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+
+
+/* FINANCE BASICS PAGE */
+
+.finance-page-hero {
+    background-color: #25152F;
+    padding: 90px 0;
+}
+
+.finance-page-hero h1 {
+    color: #F8F3EC;
+    font-size: 46px;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.finance-page-hero > .container > p:last-child {
+    color: #E9E0F0;
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+.finance-page-content {
+    background-color: #F8F3EC;
+    padding: 75px 0;
+}
+
+.finance-page-heading {
+    margin-bottom: 35px;
+}
+
+.finance-page-heading h2 {
+    color: #25152F;
+    font-size: 36px;
+}
+
+.finance-detail-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E0F0;
+    border-radius: 14px;
+    padding: 32px;
+    height: 100%;
+}
+
+.finance-detail-card span {
+    color: #B28B4E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.finance-detail-card h3 {
+    color: #25152F;
+    font-size: 24px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.finance-detail-card p {
+    color: #514B54;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .finance-page-hero h1 {
+        font-size: 35px;
+    }
+}
+
+
+/* MONEY TOOLS PAGE */
+
+.tools-hero {
+    background-color: #25152F;
+    padding: 90px 0;
+}
+
+.tools-hero h1 {
+    color: #F8F3EC;
+    font-size: 46px;
+    max-width: 680px;
+    margin-bottom: 20px;
+}
+
+.tools-hero > .container > p:last-child {
+    color: #E9E0F0;
+    max-width: 620px;
+    line-height: 1.8;
+}
+
+.tools-intro {
+    background-color: #F8F3EC;
+    padding: 65px 0 35px;
+}
+
+.tools-intro h2 {
+    color: #25152F;
+    font-size: 34px;
+    max-width: 650px;
+}
+
+.tools-intro > .container > p:last-child {
+    color: #514B54;
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+.tool-detail-section {
+    background-color: #F8F3EC;
+    padding: 25px 0;
+}
+
+.tool-detail-section.alternate {
+    background-color: #E9E0F0;
+}
+
+.tool-detail-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E0F0;
+    border-radius: 16px;
+    padding: 40px;
+}
+
+.tool-number {
+    color: #B28B4E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 30px;
+}
+
+.tool-detail-card h2 {
+    color: #25152F;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.tool-detail-card p,
+.tool-detail-card li {
+    color: #514B54;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.tool-detail-card ul {
+    padding-left: 20px;
+}
+
+.tool-visual {
+    background-color: #E9E0F0;
+    border-radius: 14px;
+    padding: 30px;
+    min-height: 230px;
+}
+
+.tool-visual > span {
+    color: #B28B4E;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.tool-visual h3 {
+    color: #25152F;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.visual-line {
+    background-color: #C9A66B;
+    width: 100%;
+    height: 7px;
+    border-radius: 10px;
+}
+
+.visual-line.short {
+    width: 65%;
+    background-color: #B7A5C5;
+}
+
+.visual-line.medium {
+    width: 80%;
+    background-color: #25152F;
+}
+
+.savings-visual {
+    background-color: #E9D7D2;
+    text-align: center;
+}
+
+.savings-visual h3 {
+    margin-top: 25px;
+}
+
+.savings-circle {
+    border: 2px solid #C9A66B;
+    border-radius: 50%;
+    width: 95px;
+    height: 95px;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #25152F;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.savings-visual p {
+    margin-bottom: 0;
+}
+
+.need-card,
+.want-card {
+    padding: 28px;
+    border-radius: 12px;
+    height: 100%;
+}
+
+.need-card {
+    background-color: #E9E0F0;
+}
+
+.want-card {
+    background-color: #E9D7D2;
+}
+
+.need-card h3,
+.want-card h3 {
+    color: #25152F;
+    font-size: 22px;
+}
+
+.need-card p,
+.want-card p {
+    margin-bottom: 12px;
+}
+
+.subscription-visual {
+    background-color: #E9E0F0;
+}
+
+.subscription-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #D3C6DC;
+    padding-top: 12px;
+}
+
+.subscription-row p {
+    color: #25152F;
+    margin: 0;
+}
+
+.subscription-row strong {
+    color: #8B7047;
+    font-size: 12px;
+}
+
+.tools-closing {
+    background-color: #25152F;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.tools-closing h2 {
+    color: #F8F3EC;
+    font-size: 35px;
+    max-width: 650px;
+    margin: 0 auto 18px;
+}
+
+.tools-closing > .container > p:not(.section-label) {
+    color: #D9CEDD;
+    line-height: 1.8;
+}
+
+.tools-closing a {
+    display: inline-block;
+    color: #25152F;
+    background-color: #C9A66B;
+    padding: 13px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 18px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .tools-hero h1 {
+        font-size: 35px;
+    }
+
+    .tool-detail-card {
+        padding: 25px;
+    }
+
+    .tools-closing h2 {
+        font-size: 29px;
+    }
+}
+
+/* MONEY PERSONALITY PAGE */
+
+.personality-hero {
+    background-color: #25152F;
+    padding: 85px 0;
+}
+
+.personality-hero h1 {
+    color: #F8F3EC;
+    font-size: 48px;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.personality-hero > .container > p:not(.section-label) {
+    color: #E9E0F0;
+    max-width: 620px;
+    line-height: 1.8;
+}
+
+.quiz-meta {
+    color: #C9A66B;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-top: 30px;
+}
+
+.personality-content {
+    background-color: #F8F3EC;
+    padding: 75px 0;
+}
+
+.quiz-heading {
+    margin-bottom: 40px;
+}
+
+.quiz-heading h2,
+.quiz-instructions h2 {
+    color: #25152F;
+    font-size: 34px;
+}
+
+.quiz-heading p,
+.quiz-instructions p:not(.section-label) {
+    color: #514B54;
+    line-height: 1.8;
+}
+
+.quiz-question {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E0F0;
+    border-radius: 14px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.quiz-question h3 {
+    color: #25152F;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.quiz-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #F8F3EC;
+    border: 1px solid #E9E0F0;
+    border-radius: 9px;
+    padding: 15px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    color: #514B54;
+    font-size: 14px;
+}
+
+.quiz-option:hover {
+    background-color: #E9E0F0;
+}
+
+.quiz-option input {
+    accent-color: #25152F;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.quiz-option strong {
+    color: #25152F;
+}
+
+.quiz-instructions {
+    background-color: #E9D7D2;
+    border-radius: 14px;
+    padding: 35px;
+    margin-top: 45px;
+    margin-bottom: 30px;
+}
+
+.quiz-instructions h2 {
+    margin-bottom: 15px;
+}
+
+.personality-result {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E0F0;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.personality-result summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 25px;
+    color: #25152F;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+.personality-result summary::-webkit-details-marker {
+    display: none;
+}
+
+.personality-result summary:hover {
+    background-color: #F8F3EC;
+}
+
+.result-arrow {
+    color: #B28B4E;
+    font-size: 23px;
+}
+
+.personality-result[open] .result-arrow {
+    transform: rotate(45deg);
+}
+
+.result-content {
+    padding: 5px 25px 25px;
+    border-top: 1px solid #E9E0F0;
+}
+
+.result-content h3 {
+    color: #25152F;
+    font-size: 21px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.result-content p {
+    color: #514B54;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.result-content strong {
+    color: #8B7047;
+    font-size: 14px;
+}
+
+.personality-note {
+    background-color: #25152F;
+    border-radius: 14px;
+    padding: 35px;
+    margin-top: 45px;
+}
+
+.personality-note h3 {
+    color: #F8F3EC;
+    font-size: 23px;
+}
+
+.personality-note p {
+    color: #D9CEDD;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.personality-note a {
+    display: inline-block;
+    color: #C9A66B;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.personality-note a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .personality-hero h1 {
+        font-size: 36px;
+    }
+
+    .quiz-heading h2,
+    .quiz-instructions h2 {
+        font-size: 29px;
+    }
+
+    .quiz-question {
+        padding: 22px;
+    }
+
+    .quiz-instructions,
+    .personality-note {
+        padding: 25px;
+    }
+}
